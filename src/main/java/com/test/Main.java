@@ -4,6 +4,6 @@ package com.test;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     static void main() {
-        IO.println(String.format("Hello World!"));
+        IO.println("Hello World!");
     }
 }
